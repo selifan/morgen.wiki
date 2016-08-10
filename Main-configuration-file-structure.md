@@ -45,6 +45,7 @@ Main configuration file (morgen.cfg.xml) must be placed in one folder with the m
 ## Common parameters
 **svgexportCmd** should contain full "shell" command that performs exporting from SVG to PNG format.
 {from} will be replaced with full source SVG file path/name, and {to} is a place for destination (created) PNG filename.
+
 **commonParams** is a place for the following attributes:
 
 * **jpgQuality** sets quality for created (resized) JPG pictures, (in percents, 100 is max, default 75)
