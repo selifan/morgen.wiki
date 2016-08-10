@@ -56,6 +56,7 @@ Main configuration file (morgen.cfg.xml) must be placed in one folder with tha m
 
 Note that these are just "default" paths and can be overrided in project definition XML file.
 **devices** contains list of all supported "devices resolutions", with can contain the following parameters (attributes):
-* name - symbolic name for device (must be unique in this application type)
-* folder - subfolder name for this device (for example, you should know that android apps contains "mdpi", "xhdpi" resource sub-folders etc.) folder parameter can be empty or omitted, in that case images created in calculated "resource" folder.
-* width is a width in pixels of target image
+* `name` - symbolic name for device (must be unique in this application type)
+* `folder` - subfolder name for this device (for example, you should know that android apps contains "mdpi", "xhdpi" resource sub-folders etc.) folder parameter can be empty or omitted, in that case images created in calculated "resource" folder.
+* `width` is a width in pixels of target image
+* `namePostfix` : in iOS projects images for different resolutions look like image@2x.png, image@4x.png, or image@144.png and so on. So instead of placing each image in personal sub-folder, we have to create specific file names and save images in the same resource folder. For that cases you can use `namePostfix` attribute (in that case `folder` is not needed). 
