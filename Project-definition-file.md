@@ -28,4 +28,10 @@ For "android" project we want to create sets for all registered screen/device re
 For "ios" we want create images just from "svg" source files and only for two resolutions - "iphone" and "iphone-2x".
 It is possible to set many "image" block in one "images" branch, specifying separated parameters for different files
 
-Note that we explicitly defined `destinationFolder` for all branches. So they will "overwrite" default "project" folder that could be defined in the [[main configuration file|Main-configuration-file-structure]] 
+Note that we explicitly defined `destinationFolder` for all branches. So they will "overwrite" default "project" folder that could be defined in the [[main configuration file|Main-configuration-file-structure]]
+
+Attribute `type` of `barnch` tag should one of application types defined in the main configuration type, otherwise this item will be skipped during image generation.
+
+`image` tag: 
+* attribute **mask** is a comma delimited file masks for images that will be handled in **sourceFolder** folder. If omitted, "*.png,*.jpg,*img,*.svg" will be used.
+* attribute **devices** sets comma delimited list of devices you want to create image sets for. Every "device" must exist in main configuration for this application type, otherwise it will be ignored.
