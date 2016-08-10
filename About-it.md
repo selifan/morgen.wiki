@@ -17,8 +17,6 @@ Morgen can convert SVG files too (resized versions will be of PNG type).
 ## Simple Using example
 
 ```php
-include_once('src/morgen.php');
-
 include_once('morgen.php');
 
 $generator = new \Morgen\IconGenerator();
@@ -27,20 +25,15 @@ $generator = new \Morgen\IconGenerator();
 $generator->setSvgConvertor('D:/inkscape/inkscape.exe -z {from} -e {to}');
 
 $options = array(
-  'project' => 'project-greatApp.xml',
+  'project' => 'greatApp.xml',
   'forced'  => false
 );
 
 $generator->createIconsFromImages($options);
 ```
-
 Morgen can create all icon sets from a single media pack for all defined projects:
 for android version, for ios version, for web application etc.
 All you need is defining all "application types" in XML configuration file.
 
 You will find "default" configuration file morgen.cfg.xml, that contains three "predefined" profiles (application types) for generated pictures:
 "android", "ios" and "webapp" (webapp is just a sample)
-
-To change them or add your own ones, edit the global in morgen.cfg.xml -
-it should be placed in the same folder with morgen.php module.
-
