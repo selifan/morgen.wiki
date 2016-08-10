@@ -13,5 +13,14 @@ It is called automatically when you call `createIconsFromImages()` with passed p
 $params can be a string, in that case it should contain project file definition name or full XML string with definition.
 Or $params can be an associative array:
 * $params['project'] - project definition file name (or XML string)
-* $params[forced'] - creating images mode: if `forced` is set to true (or any non-empty PHP value), all images will be recreated. Ny default `forced` is false, it means that if some image in "destination folder" already exists and have modification time greater that time of source image, generation will be skipped.
+* $params[forced'] - creating images mode: if `forced` is set to true (or any non-empty PHP value), all images will be recreated. By default `forced` is false, it means that if some image in "destination folder" already exists and have modification time greater that time of source image, generation will be skipped.
+
 When your project definition is ready, you can call `createIconsFromImages()` method to create all picture sets in all types of application :
+```php
+$options = array(
+  'project' => 'greatApp.xml',
+  'forced'  => true
+);
+
+$generator->createIconsFromImages($options);
+```
