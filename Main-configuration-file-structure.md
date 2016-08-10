@@ -1,4 +1,5 @@
-Main configuration file (morgen.cfg.xml) must be placed in one folder with tha main module morgen.php ,  it contains few "common" parameters and definitions for all desired "application types":
+Main configuration file (morgen.cfg.xml) must be placed in one folder with the main module morgen.php , it contains few "common" parameters and definitions for all desired "application types":
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Configuration file for morgen.php Icon generator -->
