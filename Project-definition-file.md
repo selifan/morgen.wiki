@@ -28,4 +28,4 @@ For "android" project we want to create sets for all registered screen/device re
 For "ios" we want create images just from "svg" source files and only for two resolutions - "iphone" and "iphone-2x".
 It is possible to set many "image" block in one "images" branch, specifying separated parameters for different files
 
-Note that we explicitly defined `destinationFolder` for all branches. So they will "overwrite" default "project" folder that could be defined in the [[main configuration file|WikiLink]] 
+Note that we explicitly defined `destinationFolder` for all branches. So they will "overwrite" default "project" folder that could be defined in the [[main configuration file|Main-configuration-file-structure]] 
