@@ -34,5 +34,9 @@ Note that we explicitly defined `destinationFolder` for all branches. So they wi
 Attribute `type` of `branch` tag must be one of application types defined in the main configuration file, otherwise this item will be skipped during image generation.
 
 `image` tag: 
-* attribute **mask** is a comma delimited file masks for images that will be handled in **sourceFolder** folder. If omitted, "\*.png,\*.jpg,\*img,\*.svg" will be used.
+* attribute **mask** is a comma delimited file masks for images that will be handled in **sourceFolder** folder. If omitted, "\*.png,\*.jpg,\*img,\*.svg" will be used. It is possible to have more than one "mask" tag, for example if you want to generate only selected device resolution files for specific filename, you can make somethin like this:
+```xml
+   <image mask="BigLogo*.png" devices="mdpi,hdpi" />
+   <image mask="button*.png" devices="mdpi,hdpi,xhdpi,xxhdpi" />
+```
 * attribute **devices** sets comma delimited list of devices you want to create image sets for. Every "device" must exist in main configuration for this application type, otherwise it will be ignored.
