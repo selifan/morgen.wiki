@@ -7,8 +7,9 @@ $generator = new \Morgen\IconGenerator();
 $generator->setSvgConvertor('D:/app/inkscape/inkscape.exe -z {from} -e {to}');
 ```
 `loadConfig($fname = false)` - loading main configuration from XML file. If parameter is empty, default morgen.cfg.xml is used. But you can pass specific file name to override it. Method is called in class constructor, so usually you don't need to call it manually.
-**{from}** is a placeholder for full path+filename of a source image file.
-**{to}** is a placeholder for full path+filename of a generatd (resized) image file.
+
+* **{from}** is a placeholder for full path+filename of a source image file.
+* **{to}** is a placeholder for full path+filename of a generatd (resized) image file.
 
 `loadProjectDef($xmlName)` : loads project definition from passed filename (or full XML string).
 It is called automatically when you call `createIconsFromImages()` with passed project file name.
